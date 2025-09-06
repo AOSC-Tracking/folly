@@ -40,7 +40,7 @@
 #define FOLLY_HAS_ATOMIC_SHARED_PTR_HOOKED_LIBCXX 0
 #endif
 
-#if defined(__GLIBCXX__)
+#if defined(__GLIBCXX__) && !FOLLY_RISCV64
 
 namespace folly {
 namespace detail {
